@@ -1,0 +1,25 @@
+{
+  "name": "gaa-cd1.0.0",
+  "module": "server.ts",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "private": true,
+  "scripts": {
+    "dev": "bun run --watch server.ts",
+    "start": "bun run server.ts",
+    "build": "tsc --noemit",
+    "lint": "bun lint .",
+    "elint": "eslint ."
+  },
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "hono": "^4.9.8",
+    "winston": "^3.17.0",
+    "zod": "^4.1.11"
+  }
+}
