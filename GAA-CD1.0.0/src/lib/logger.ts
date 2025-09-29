@@ -12,8 +12,8 @@ const logger: Logger = winston.createLogger({
   ),
   defaultMeta: { service: "user-service" },
   transports: [
-    new winston.transports.File({ filename: "error.log", level: "error" }),
-    new winston.transports.File({ filename: "combined.log" }), // all logs
+    new winston.transports.File({ filename: "logs/error.log", level: "error" }),
+    new winston.transports.File({ filename: "logs/combined.log" }), // all logs
   ],
 });
 

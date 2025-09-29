@@ -1,6 +1,6 @@
 {
   "name": "gaa-cd1.0.0",
-  "module": "server.ts",
+  "module": "src/server.ts",
   "devDependencies": {
     "@types/bun": "latest"
   },
@@ -9,11 +9,12 @@
   },
   "private": true,
   "scripts": {
-    "dev": "bun run --watch server.ts",
-    "start": "bun run server.ts",
+    "dev": "bun run --watch src/server.ts",
+    "start": "bun run src/server.ts",
     "build": "tsc --noemit",
     "lint": "bun lint .",
-    "elint": "eslint ."
+    "elint": "eslint .",
+    "test": "bun run src/test.ts"
   },
   "type": "module",
   "dependencies": {

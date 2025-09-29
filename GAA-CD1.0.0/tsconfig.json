@@ -10,16 +10,25 @@
     "baseUrl": ".", // root of your project
     "paths": {
       "@env": ["src/config/env"],
+
+      "@logger": ["src/lib/logger"],
+
+
       "@routes/*": ["src/routes/*"],
       "@middlewares/*": ["src/middlewares/*"],
+      
       "@controllers/*": ["src/controllers/*"],
       "@Gcontrollers/*": ["src/controllers/global/*"],
+
+
+      "@Gschema/*": ["src/db.config/schema/global/*"], 
       "@schema/*": ["src/db.config/schema/*"],
-      "@Gschema/*": ["src/db.config/schema/global/*"],
+
       "@utils/*": ["src/utils/*"],
       "@lib/*": ["src/lib/*"],
       "@config/*": ["src/config/*"],
-      "@db.config/*": ["src/db.config/*"],
+
+      "@dbMatlasConn": ["src/db.config/db/mongodb.atlas.conn"],
     },
     
 
